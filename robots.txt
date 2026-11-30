@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://englishlilshoghl.github.io/cv-omar-saeed/sitemap.xml
